@@ -1,24 +1,24 @@
-# AI Dashboard
+# Smart Analytics Tool 📊
 
-## Project Description
+## 📌 Description
+This project is a Streamlit-based Smart Analytics Tool that allows users to upload CSV files and perform data analysis easily.
 
-This project analyzes the Titanic dataset and creates visualizations to understand passenger survival patterns.
+## 🚀 Features
+- CSV Upload
+- Dataset Preview
+- Missing Values Analysis
+- Statistical Summary
+- Interactive Visualizations
 
-## Features
+## 🛠️ Technologies Used
+- Python
+- Streamlit
+- Pandas
+- Matplotlib
+- Seaborn
 
-* Dataset Overview
-* Missing Value Analysis
-* Data Cleaning
-* KPIs
-* 5 Visualizations
+## ▶️ How to Run
+streamlit run app.py
 
-## Tools Used
-
-* Python
-* Pandas
-* Matplotlib
-* Google Colab
-
-## Dataset
-
-Titanic Dataset
+## 👨‍💻 Author
+Student Project
